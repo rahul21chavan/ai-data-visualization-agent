@@ -1,5 +1,7 @@
 # AI Data Visualization Agent
 
+![AI Data Visualization Agent start screen](docs/screenshot.png)
+
 A Streamlit app that lets you ask questions about a CSV file in plain English. A Together AI language model writes Python analysis code for your question, and the code runs in an [E2B](https://e2b.dev) cloud sandbox. The resulting charts and output appear in the app.
 
 ## How it works
